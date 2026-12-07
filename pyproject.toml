@@ -1,0 +1,5 @@
+# Development settings only. TierCraft itself installs by copying the
+# tiercraft/ folder into Inkscape's user extensions folder; it has no build step.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::ResourceWarning", "ignore::DeprecationWarning"]

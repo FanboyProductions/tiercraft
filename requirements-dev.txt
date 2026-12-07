@@ -1,0 +1,9 @@
+# Only for running the tests outside Inkscape. Inkscape ships inkex itself.
+# Install inkex with --no-deps (its GUI extra needs GTK), then these:
+inkex==1.4.1
+lxml
+numpy
+tinycss2
+cssselect
+packaging
+pytest

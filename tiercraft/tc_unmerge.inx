@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Unmerge Segment</name>
+  <id>org.tiercraft.unmerge</id>
+  <label>Select one or more merged segment markers on Scaffold_Handles.</label>
+  <effect needs-live-preview="false">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="TierCraft"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">tc_unmerge.py</command>
+  </script>
+</inkscape-extension>

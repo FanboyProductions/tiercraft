@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>New Composition</name>
+  <id>org.tiercraft.new_composition</id>
+  <param name="tab" type="notebook">
+    <page name="page" gui-text="Page">
+      <param name="pages" type="int" min="1" max="1" gui-text="Pages (spreads arrive in Phase 3):">1</param>
+      <param name="side" type="optiongroup" appearance="combo" gui-text="Side for one page:">
+        <option value="recto">Recto (right-hand)</option>
+        <option value="verso">Verso (left-hand)</option>
+      </param>
+      <label>Page preset: Direct-market floppy (more presets arrive in Phase 3). A project_standards.json beside the saved file overrides these settings.</label>
+    </page>
+    <page name="gutters" gui-text="Gutters and direction">
+      <param name="gutter_preset" type="optiongroup" appearance="combo" gui-text="Gutter preset:">
+        <option value="western_modern">Western Modern (1/8")</option>
+        <option value="western_classic">Western Classic (1/4")</option>
+        <option value="western_tight">Western Tight (0.08")</option>
+        <option value="manga_shogakukan">Manga, Shogakukan course</option>
+        <option value="manga_commercial">Manga, commercial standard</option>
+        <option value="manga_tankobon_median">Manga, measured tankobon median</option>
+      </param>
+      <param name="reading_direction" type="optiongroup" appearance="combo" gui-text="Reading direction:">
+        <option value="LTR">Left to right</option>
+        <option value="RTL">Right to left</option>
+      </param>
+      <param name="working_scale" type="float" min="0.5" max="4" precision="2" gui-text="Working scale:">1.5</param>
+      <param name="lay_tiers" type="bool" gui-text="Lay down standard tiers now">false</param>
+    </page>
+  </param>
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="TierCraft"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">tc_new_composition.py</command>
+  </script>
+</inkscape-extension>
