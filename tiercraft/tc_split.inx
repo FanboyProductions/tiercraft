@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Cut, Split Panel or Grid</name>
+  <id>org.tiercraft.split</id>
+  <param name="mode" type="notebook">
+    <page name="cut" gui-text="Cut">
+      <label>Select a line or path you drew across the panels.</label>
+      <param name="kind" type="optiongroup" appearance="combo" gui-text="Kind:">
+        <option value="auto">From the line's angle</option>
+        <option value="horizontal">Horizontal</option>
+        <option value="vertical">Vertical</option>
+      </param>
+      <param name="tier_choice" type="optiongroup" appearance="combo" gui-text="Tier choice (needed once, when the page reaches its standard tier count):">
+        <option value="none">Not chosen</option>
+        <option value="split">Split inside a tier</option>
+        <option value="additional">Additional full tier</option>
+        <option value="free">Free full-width tier</option>
+      </param>
+      <param name="confirm_above" type="bool" gui-text="Add a tier above the project standard">false</param>
+      <param name="confirm_sure" type="bool" gui-text="I am really sure I want an Nth tier on this page">false</param>
+    </page>
+    <page name="split" gui-text="Split Panel">
+      <label>Select one panel's border.</label>
+      <param name="direction" type="optiongroup" appearance="combo" gui-text="Direction:">
+        <option value="vertical">Vertical</option>
+        <option value="horizontal">Horizontal</option>
+      </param>
+      <param name="parts" type="int" min="2" max="12" gui-text="Parts K:">2</param>
+    </page>
+    <page name="grid" gui-text="Grid">
+      <label>On a fresh page block: R tiers of C panels.</label>
+      <param name="rows" type="int" min="1" max="10" gui-text="Rows R:">3</param>
+      <param name="cols" type="int" min="1" max="12" gui-text="Columns C:">3</param>
+    </page>
+  </param>
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="TierCraft"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">tc_split.py</command>
+  </script>
+</inkscape-extension>

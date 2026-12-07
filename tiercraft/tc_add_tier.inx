@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Add Tier</name>
+  <id>org.tiercraft.add_tier</id>
+  <label>Select a horizontal line you drew, or enter the position.</label>
+  <param name="position" type="float" min="0" max="1000" precision="4" gui-text="Tier gutter position (from the page top, print size, project units):">0</param>
+  <param name="confirm_above" type="bool" gui-text="Add a tier above the project standard">false</param>
+  <param name="confirm_sure" type="bool" gui-text="I am really sure I want an Nth tier on this page">false</param>
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="TierCraft"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">tc_add_tier.py</command>
+  </script>
+</inkscape-extension>
